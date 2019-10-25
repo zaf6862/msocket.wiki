@@ -57,7 +57,7 @@ Now to run the client code, switch to the second terminal and do the following s
      java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  1 1 5
    ```
 
-At this point your client will output the total time from sending the request to receiving the corresponding number of bytes. You can save this output to a file and later process it. 
+At this point your client will output the total time from sending the request to receiving the corresponding number of bytes. You can save this output to a file and later process it (See the last section for how to save the log file). 
 
 # Run TCP Client and Server code
 
@@ -96,7 +96,7 @@ Now to run the client code, switch to the second terminal and do the following s
      java TCPClient localhost 7778  1 1 5
    ```
 
-At this point your client will output the total time from sending the request to receiving the corresponding number of bytes. You can save this output to a file and later process it.
+At this point your client will output the total time from sending the request to receiving the corresponding number of bytes. You can save this output to a file and later process it (See the last section for how to save the log file).
 
 # Processing the data
 There is a helpful script in this folder by the name of "plot_overhead.py". You can use it to plot the median transfer time ratio or difference. It however needs the log files named in a specific format. So when you are running the client code for MSocket or TCP you can store the output as such.
@@ -117,13 +117,14 @@ or
 java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  0 1 100 > 1kb_msocket.txt
 ```
 
+
+
+
 Once you have stored the log files like this you can run the following command to get the plots.
 
-````
+```
 python plot_overhead.py ratio    #to get median transfer time ratio of MSocket over TCP
-
 or  
-
 python plot_overhead.py difference    #to get median transfer time difference of MSocket over TCP
-````
+```
 
