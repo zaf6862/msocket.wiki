@@ -26,7 +26,7 @@ At this point you would need to have two separate terminals open, one for runnin
 
 For running the server follow this set of instructions:
 
-1) change directory to overhead_script.
+1) change directory to overhead_scripts.
    ``` 
      cd overhead_scripts
    ```
@@ -44,7 +44,7 @@ For running the server follow this set of instructions:
       ```
 Now to run the client code, switch to the second terminal and do the following set of steps (assuming you are at the root folder of the repository).
 
-1) change directory to overhead_script.
+1) change directory to overhead_scripts.
    ``` 
      cd overhead_scripts
    ```
@@ -64,7 +64,7 @@ At this point your client will output the total time from sending the request to
 To get the transfer times for TCP, again have two terminals open, one for the server and one for the client.
 
 To run the server follow this set of instructions.
-1) change directory to overhead_script.
+1) change directory to overhead_scripts.
    ``` 
      cd overhead_scripts
    ```
@@ -83,7 +83,7 @@ By default the server will run on (localhost:7778) but you can specify the IP an
 
 Now to run the client code, switch to the second terminal and do the following set of steps (assuming you are the root folder of the repository).
 
-1) change directory to overhead_script.
+1) change directory to overhead_scripts.
    ``` 
      cd overhead_scripts
    ```
