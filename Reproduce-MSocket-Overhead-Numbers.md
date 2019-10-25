@@ -101,20 +101,20 @@ At this point your client will output the total time from sending the request to
 # Processing the data
 There is a helpful script in this folder by the name of "plot_overhead.py". You can use it to plot the median transfer time ratio or difference. It however needs the log files named in a specific format. So when you are running the client code for MSocket or TCP you can store the output as such.
 ```
-java TCPClient localhost 7777  1 1 100 > 1mb_tcp.txt
+java TCPClient localhost 7777  16 1 100 > 16mb_tcp.txt
 
 or 
 
-java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  1 1 100 > 1mb_msocket.txt
+java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  1 32 100 > 32mb_msocket.txt
 
 ```
 if flow size is in kb then 
 ```
-java TCPClient localhost 7777  0 1 100 > 1kb_tcp.txt
+java TCPClient localhost 7777  0 4 100 > 4kb_tcp.txt
 
 or 
 
-java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  0 1 100 > 1kb_msocket.txt
+java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  0 32 100 > 32kb_msocket.txt
 ```
 
 
@@ -123,9 +123,9 @@ java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  0 1 100 > 1kb
 Once you have stored the log files like this you can run the following command to get the plots.
 
 ```
-python plot_overhead.py ratio    #to get median transfer time ratio of MSocket over TCP
+python plot_overhead.py ratio    #to get median transfer time ratio 
 or  
-python plot_overhead.py difference    #to get median transfer time difference of MSocket over TCP
+python plot_overhead.py difference    #to get median transfer time difference
 ```
 # Clean up
 After you are done run the following commands from the root directory of the repo.
