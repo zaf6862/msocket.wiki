@@ -124,6 +124,6 @@ python plot_overhead.py ratio    #to get median transfer time ratio of MSocket o
 
 or  
 
-python plot_overhead.py ratio    #to get median transfer time difference of MSocket over TCP
+python plot_overhead.py difference    #to get median transfer time difference of MSocket over TCP
 ```
 
