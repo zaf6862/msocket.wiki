@@ -74,7 +74,7 @@ To run the server follow this set of instructions.
    ```
 3) Run the server code.
    ```
-     java MSocketServer 
+     java TCPServer 
    ```
 By default the server will run on (localhost:7778) but you can specify the IP and port by providing them as           command line arguments as such
       ```
