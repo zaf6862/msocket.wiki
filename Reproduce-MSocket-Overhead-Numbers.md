@@ -99,7 +99,7 @@ Now to run the client code, switch to the second terminal and do the following s
 At this point your client will output the total time from sending the request to receiving the corresponding number of bytes. You can save this output to a file and later process it.
 
 # Processing the data
-There is a helpful script in this folder by the name of "plot_overhead.py". You can use it to visualize the the median transfer time ratio or difference. It however need the log files named in a specific format. So when you are running the client code for MSocket or TCP you can store the output as such.
+There is a helpful script in this folder by the name of "plot_overhead.py". You can use it to plot the median transfer time ratio or difference. It however needs the log files named in a specific format. So when you are running the client code for MSocket or TCP you can store the output as such.
 ```
 java TCPClient localhost 7777  1 1 100 > 1mb_tcp.txt
 
