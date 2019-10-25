@@ -120,6 +120,10 @@ java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  0 1 100 > 1kb
 Once you have stored the log files like this you can run the following command to get the plots.
 
 ```
-python plot_overhead.py
+python plot_overhead.py ratio    #to get median transfer time ratio of MSocket over TCP
+
+or  
+
+python plot_overhead.py ratio    #to get median transfer time difference of MSocket over TCP
 ```
 
