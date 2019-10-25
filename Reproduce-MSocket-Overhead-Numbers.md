@@ -52,9 +52,9 @@ Now to run the client code, switch to the second terminal and do the following s
    ```
      javac  -cp ../jars/msocket-1.0.0.jar:. MSocketClient.java
    ```
-3) Run the client code. The first argument to MSocketClient code is the IP of the server, second is the port number, third is indicator value that tells the script whether the flow size specified by the user is in "KB" or "MB", fourth argument is the actual flow size, fifth argument is number of rounds. A sample command to run the client that fetches 1 MB from the server for 100 rounds is as follows.
+3) Run the client code. The first argument to MSocketClient code is the IP of the server, second is the port number, third is indicator value that tells the script whether the flow size specified by the user is in "KB" or "MB", fourth argument is the actual flow size, fifth argument is number of rounds. A sample command to run the client that fetches 1 MB from the server for 5 rounds is as follows.
    ```
-     java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  1 1 100
+     java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 7777  1 1 5
    ```
 
 At this point your client will output the total time from sending the request to receiving the corresponding number of bytes. You can save this output to a file and later process it. 
@@ -91,9 +91,9 @@ Now to run the client code, switch to the second terminal and do the following s
    ```
      javac TCPClient.java
    ```
-3) Run the client code. The first argument to TCPClient code is the IP of the server, second is the port number, third is indicator value that tells the script whether the flow size specified by the user is in "KB" or "MB", fourth argument is the actual flow size, fifth argument is number of rounds. A sample command to run the client that fetches 1 MB from the server for 100 rounds is as follows.
+3) Run the client code. The first argument to TCPClient code is the IP of the server, second is the port number, third is indicator value that tells the script whether the flow size specified by the user is in "KB" or "MB", fourth argument is the actual flow size, fifth argument is number of rounds. A sample command to run the client that fetches 1 MB from the server for 5 rounds is as follows.
    ```
-     java TCPClient localhost 7778  1 1 100
+     java TCPClient localhost 7778  1 1 5
    ```
 
 At this point your client will output the total time from sending the request to receiving the corresponding number of bytes. You can save this output to a file and later process it.
