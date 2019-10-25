@@ -4,6 +4,12 @@ To get started, clone the git repository using the following command.
 git clone https://github.com/zaf6862/msocket.git
 ```
 
+Change directory to the repo.
+
+```
+cd msocket
+```
+
 Checkout the overheadnumbers branch.
 
 ```
