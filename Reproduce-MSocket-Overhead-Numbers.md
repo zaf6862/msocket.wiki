@@ -10,7 +10,7 @@ Checkout the overheadnumbers branch.
 git checkout overheadnumbers
 
 ```
-In order to set the chunk size, navigate to the file msocket/src/edu/umass/cs/msocket/MWrappedOutputStream.java
+If you want to change the chunk size, navigate to the file MWrappedOutputStream.java
 and change it at line number 49. Following is a github link to this line.
 
 https://github.com/zaf6862/msocket/blob/2e2bc0e610aa7eea99b7763a6566cf62295dcad8/src/edu/umass/cs/msocket/MWrappedOutputStream.java#L49
