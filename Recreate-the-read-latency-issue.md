@@ -55,8 +55,8 @@ The instructions for running this are also almost the same as above except for w
 
 ```
 git clone https://github.com/zaf6862/msocket.git
-git checkout FixReadLatencyPartialChanges
 cd msocket
+git checkout FixReadLatencyPartialChanges
 ant jar
 cd ReadLatencyScripts
 
