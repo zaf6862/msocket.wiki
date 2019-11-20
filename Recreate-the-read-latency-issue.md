@@ -8,6 +8,7 @@ git clone https://github.com/zaf6862/msocket.git
 ```
 2) Checkout the FixReadLatencyNoChanges branch
 ```
+cd msocket
 git checkout FixReadLatencyNoChanges 
 ```
 3)Compile the code
@@ -35,6 +36,7 @@ The steps are almost the same as above for this except for one difference which 
 
 ```
 git clone https://github.com/zaf6862/msocket.git
+cd msocket
 git checkout zerobytecopy
 ant jar
 cd ReadLatencyScripts
