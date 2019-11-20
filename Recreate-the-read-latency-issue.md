@@ -68,3 +68,5 @@ java -cp ../jars/msocket-1.0.0.jar:. MSocketServer [ServerIP]
 javac -cp ../jars/msocket-1.0.0.jar:. MSocketClient.java
 java -cp ../jars/msocket-1.0.0.jar:. MSocketClient [ServerIP] 0 1 
 ```
+
+If you need to change the logging levels navigate to the file ReadLatencyScripts/logging.properties.
